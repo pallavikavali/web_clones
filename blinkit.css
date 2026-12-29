@@ -1,0 +1,91 @@
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+nav{
+    height: 80px;
+    width: 100%;
+    border-bottom: 1px solid gainsboro;
+    display: flex;
+    justify-content: space-around;
+    align-items: center;
+}
+nav input{
+    height: 50px;
+    width: 500px;
+    border-radius: 20px;
+    background-color: gainsboro;
+    border: 0;
+}
+#img{
+    height: 150px;
+    width: 300px;
+    position: relative;
+right: 50px;
+
+}
+#d1 img{
+    height: 40px;
+    width: 50px;
+}
+#d1{
+    display: flex;
+    height: 40px;
+    width: max-content;
+    background-color: gainsboro;
+    align-items: center;
+    border-radius: 20px;
+}
+nav div{
+   position: relative;
+   right: 80px;
+}
+#header img{
+    height: 272px;
+    width: 92vw;
+    position: relative;
+    left: 50px;
+}
+#e1 img{
+    width: 335px;
+    height: 195px;
+    margin-left: 20px;
+}
+#e2 img{
+    height: 188px;
+    width: 128px;
+}
+#e2{
+    display: grid;
+    grid-template-columns: repeat(10,1fr);
+    grid-template-rows: auto;
+    padding-right: 50px;
+}
+#footer{
+    height: 80vh;
+    width: 100%;
+    display: flex;
+    justify-content: space-around;
+    padding-top: 100px;
+}
+#footer p{
+    font-size: 15px;
+    line-height: 20px;
+    color: gray;
+}
+#d2{
+    display: flex;
+    justify-content:space-around ;
+}
+#e3 img{
+    height: 30px;
+    width:98px;
+    margin-left: 20px;
+    margin-top: -10px;
+}
+#e3{
+    display: flex;
+    margin-right: 150px;
+    
+}

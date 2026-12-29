@@ -1,0 +1,403 @@
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+#back{
+    width: 100%;
+    height: 100vh;
+    color: white;
+     background: rgba(0,0,0,0.55);
+}
+
+
+
+#video{
+    width: 100%;
+    height: 100vh;
+    object-fit: cover; 
+    position: absolute;
+    z-index: -1;
+   
+}
+#d1 button{
+    height: 48px;
+    width: 144px;
+    border: 0;
+    border-radius: 10px;
+    margin-top: 20px;
+
+}
+ #d1{
+    position: relative;
+    top: 200px;
+    left: 500px;
+    display: inline-block;
+    text-align: center;
+}
+#d1 h1{
+    font-size: 60px;
+}
+#d1 p{
+    font-size: 20px;
+}
+#white{
+    height: 130vh;
+    width: 100%;
+   
+}
+#img{
+    height: 173px;
+    width: 173px;
+    position: relative;
+    right: 75vw;
+    top: 20vh;
+}
+#img1{
+    height: 28px;
+    width: 35px;
+    position: relative;
+    right: 70vw;
+    top: -50vh;
+}
+#img2{
+    height: 189px;
+    width: 179px;
+    position: relative;
+    left: 70vw;
+    top: -50vh;
+}
+#img3{
+    height: 189px;
+    width: 189px;
+    position: relative;
+    left: 55vw;
+}
+#img4{
+    height: 25px;
+    width: 32px;
+}
+#img5{
+    height: 25px;
+    width: 32px;
+    position:relative;
+    left:  50vw;
+    top: -40vh;
+}
+#d2{
+    position: relative;
+    left: -5vw;
+    top: -60vh;
+    text-align: center;
+}
+#d3{
+    height: 90px;
+    width: 70vw;
+    background-color: whitesmoke;
+    position: relative;
+    top: -150px;
+    left: 180px;
+    border-radius: 20px;
+    display: flex;
+}
+#d4{
+    height: 90px;
+    width: 23vw;
+   
+    color: grey;
+    
+}
+#d4 img{
+    position: relative;
+    left: 170px;
+    top: -40px;
+}
+#d5{
+    height: 90px;
+    width: 23vw;
+    
+    color: grey;
+}
+#d5 img{
+position: relative;
+    left: 120px;
+    top: -60px;
+    height: 62px;
+    width: 39px;
+}
+#d6{
+     height: 90px;
+    width: 23vw;
+   
+    color: grey;
+}
+#d6 img{
+    height: 40px;
+    width: 40px;
+    position: relative;
+    left: 170px;
+    top: -60px;
+    
+}
+#pink{
+    height: 100vh;
+    width: 100%;
+    background: linear-gradient(pink,white);
+    text-align: center;
+}
+#d8{
+    position: relative;
+    left: 0px;
+    top: 100px;
+}
+#d7{
+    height:110px ;
+    width: 127px;
+    
+    background-color: whitesmoke;
+    border-radius: 12px;
+    position: relative;
+    left: 600px;
+    top: -60px;
+}
+#a1{
+    height: 68px;
+    width: 108px;
+}
+#pink h1{
+    position: relative;
+    left: 0px;
+    top: 40px;
+    color: white;
+    font-size: 50px;
+}
+#p3{
+    color: rgb(83, 80, 80);
+      position: relative;
+    left: 0px;
+    top: 40px;
+    font-size: 20px;
+}
+#left section{
+    height: 95px;
+    width: 89px;
+    background-color: whitesmoke;
+   
+   
+}
+#right section{
+    height: 95px;
+    width: 89px;
+    background-color: whitesmoke;
+   
+    
+    
+}
+#right{
+   
+     position: relative;
+    left: 850px;
+    top: -410px;
+    display: grid;
+    grid-template-columns: 90px 90px;
+    grid-template-rows: auto;
+    gap: 20px;
+}
+#left{
+   
+     position: relative;
+    left:290px;
+    top: -200px;
+    display: grid;
+     grid-template-columns: 90px 90px;
+    grid-template-rows: auto;
+    gap: 20px;
+}
+#black{
+    height: 100vh;
+    width: 100%;
+    background-color: black;
+  
+}
+#a2{
+    height: 224px;
+    width: 224px;
+    position: relative;
+    left: 80vw;
+    top: -60px;
+    
+}
+#a3{
+    height: 173px;
+    width: 173px;
+    position: relative;
+    right: 250px;
+}
+#a4{
+    height: 150px;
+    width: 300px;
+    position: relative;
+    left: 500px;
+    top: -100px;
+}
+.a5 img{
+    height: 70px;
+    width: 70px;
+    
+}
+#a6{
+    color: white;
+    display: flex;
+    position: relative;
+    left: 250px;
+    top: 50px;
+}
+.a5 p{
+    color: goldenrod;
+    font-size: 20px;
+    position: relative;
+    top: 30px;
+    right: 150px;
+}
+.a5 h1{
+    font-size: 20px;
+}
+.a5{
+    display:flex ;
+    
+}
+#all{
+    height: 100vh;
+    width: 100%;
+    border: 2px solid black;
+    text-align: center;
+}
+#all h1{
+    font-size: 90px;
+}
+#p{
+    font-family:'Trebuchet MS', 'Lucida Sans Unicode', 'Lucida Grande', 'Lucida Sans', Arial, sans-serif;
+    font-size: 20px;
+    color: gray;
+    margin-top: -20px;
+}
+#a7 section{
+    height: 406px;
+    width: 253px;
+    border: 2px solid pink;
+    margin-left: 20px;
+    border-radius: 10px;
+}
+#a7{
+    display: flex;
+    padding-top: 60px;
+    padding-left: 120px;
+}
+a img{
+    height: 144px;
+    width: 144px;
+    position: relative;
+    top: 30px;
+    border-radius: 20px;
+
+    
+}
+a h3{
+   position: relative;
+   top: 30px;
+   right: 0px;
+}
+#p1{
+    position: relative;
+    display: inline-block;
+    top: 40px;
+    font-size: 18px;
+    color: gray;
+}
+#p2{
+    position: relative;
+    top: 100px;
+}
+.e1{
+    border-radius: 80px;
+}
+a{
+    text-decoration: none;
+    color: black;
+}
+#last{
+    height: 100vh;
+    width: 100%;
+    
+}
+#e2{
+    height: 85vh;
+    width: 84vw;
+    border: 5px solid pink;
+    border-radius: 30px;
+    margin-left: 95px;
+    margin-top: 70px;
+    background: linear-gradient(rgb(253, 222, 227),white);
+}
+#button img{
+    height: 56px;
+    width: 188px;
+}
+#button{
+    height: 56px;
+    width: 188px;
+    border: 0;
+    position: relative;
+    right: 48vw;
+    top: 45vh;
+    
+}
+#e2 h1{
+    position: relative;
+    display: inline-block;
+    font-size: 40px;
+    top:150px;
+    left: 50px;
+}
+#e2 p{
+    position: relative;
+    display: inline-block;
+    font-size: 20px;
+    top: 200px;
+    left: -350px;
+}
+#e3{
+    height: 470px;
+    width: 456px;
+    position: relative;
+    left: 600px;
+}
+#e4{
+    height: 227px;
+    width: 227px;
+    position: relative;
+    left: 80px;
+    top: -50px;
+}
+#footer{
+    height: 97vh;
+    width: 100%;
+    background-color: black;
+}
+#r{
+    color: white;
+    font-size: 20px;
+}
+#s{
+    color: grey;
+    font-size: 20px;
+}
+#p5{
+    display: flex;
+    justify-content: space-around;
+    padding-top: 100px;
+}
+
+body{
+    overflow-x: hidden;
+}
